@@ -1,6 +1,6 @@
 # 3bravewidows Website
 
-A literary and art project to showcase writings from the past, honoring the legacy of an earlier generation, with visual themes of Old Malaya (1890s–1990s) including British colonial and WWII Japanese occupation periods.
+A literary and art project to showcase writings from the past, honouring the legacy of an earlier generation, with visual themes of Old Malaya (1890s–1990s) including British colonial and WWII Japanese occupation periods.
 
 ---
 
